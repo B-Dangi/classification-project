@@ -8,7 +8,7 @@ st.set_page_config(page_title="Classification App", layout="centered")
 st.title("Classification App")
 st.caption("Machine Learning Classification Application deployed using Streamlit Community Cloud.")
 
-MODEL_PATH = "model.joblib"  # Update to your .joblib filename in the GitHub repo
+MODEL_PATH = "classification_model.joblib"  # Update to your .joblib filename in the GitHub repo
 
 
 @st.cache_resource
